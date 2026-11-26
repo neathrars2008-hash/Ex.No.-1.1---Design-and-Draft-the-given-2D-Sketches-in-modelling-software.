@@ -79,7 +79,8 @@ To sketch the given drawing with dimensions using fusion 360 tool.
     Check the completed 2D sketch against the given reference drawing. Save the Fusion 360 design with an appropriate project name. Ensure that the dimensions, symmetrical profile and central cutout match the required design . Save the completed Fusion 360 design and drawing file with the appropriate project name.
   
 ## SKETCHS
-![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
+<img width="993" height="702" alt="image" src="https://github.com/user-attachments/assets/94906063-b591-451a-94e1-b310a9f37658" />
+
 
 ## OUTPUT
 <img width="1006" height="706" alt="Screenshot 2026-11-26 231430" src="https://github.com/user-attachments/assets/d1f1dd0a-48c9-41be-808d-2964df6a0e53" />
